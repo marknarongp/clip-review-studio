@@ -1,0 +1,19 @@
+services:
+  clip-review-studio:
+    build: .
+    image: clip-review-studio
+    container_name: clip-review-studio
+    ports:
+      - "8000:8000"
+    environment:
+      - CRS_DATA=/data
+      - CRS_HOST=0.0.0.0
+      - CRS_PORT=8000
+    volumes:
+      # DATA_DIR = folder that holds ORIGINAL-RECORD / TRANSCRIPT / OUTPUT / EDIT-EXCEL
+      # default "." = the folder where you run `docker compose` (set in .env to point elsewhere)
+      - "${DATA_DIR:-.}/ORIGINAL-RECORD:/data/ORIGINAL-RECORD:ro"
+      - "${DATA_DIR:-.}/TRANSCRIPT:/data/TRANSCRIPT:ro"
+      - "${DATA_DIR:-.}/OUTPUT:/data/OUTPUT"
+      - "${DATA_DIR:-.}/EDIT-EXCEL:/data/EDIT-EXCEL"
+    restart: unless-stopped

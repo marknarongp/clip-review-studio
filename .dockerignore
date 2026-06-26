@@ -1,0 +1,12 @@
+ORIGINAL-RECORD/
+TRANSCRIPT/
+OUTPUT/
+EDIT-EXCEL/
+*.mp4
+*.webm
+*.csv
+*.xlsx
+__pycache__/
+*.pyc
+.git/
+.env

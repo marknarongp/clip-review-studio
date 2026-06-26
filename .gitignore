@@ -1,0 +1,12 @@
+# --- data & generated output (do NOT commit) ---
+ORIGINAL-RECORD/
+TRANSCRIPT/
+OUTPUT/
+EDIT-EXCEL/
+*.mp4
+*.webm
+# --- python / env ---
+__pycache__/
+*.pyc
+.env
+.DS_Store
